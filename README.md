@@ -28,12 +28,11 @@
 <!-- ================= PROFILE BADGES ====================== -->
 
 <a href="https://github.com/[varshini-S-max]">
-  <img src="https://img.shields.io/github/followers/[varshini-S-max]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="GitHub Followers"/>
+
 </a>
 <a href="https://github.com/[varshini-S-max]?tab=repositories">
-  <img src="https://img.shields.io/github/stars/[varshini-S-max]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="GitHub Stars"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=[varshini-S-max]&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
+
 
 </div>
 
@@ -232,27 +231,11 @@ I'd love to connect with developers, students and tech enthusiasts!
 
 <br/>
 
-<a href="https://www.linkedin.com/in/[YOUR-LINKEDIN-USERNAME]/">
+<a href="https://www.linkedin.com/in/varshini-s-a5a578382">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/[YOUR-X-USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/[YOUR-INSTAGRAM-USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@[YOUR-TIKTOK-USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUR-YOUTUBE-USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="mailto:[YOUR-EMAIL-ADDRESS]">
+<a href="mailto:[varshinisasi28@gmail.com]">
   <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
 </a>
 
